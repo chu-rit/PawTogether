@@ -1,0 +1,7 @@
+# Godot
+.godot/
+tools/godot/
+
+# 빌드 산출물
+web/
+build/
